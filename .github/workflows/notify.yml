@@ -2,7 +2,7 @@ name: BTEB Notice Reminder
 
 on:
   schedule:
-    - cron: "0 3,15 * * *"
+    - cron: "47 3,15 * * *"
   workflow_dispatch:
 
 permissions:
